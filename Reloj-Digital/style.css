@@ -1,0 +1,59 @@
+/* Fondo general con gradiente */
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #1f1c2c, #928dab);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Contenedor del reloj */
+.reloj-container {
+    text-align: center;
+    color: #fff;
+}
+
+/* Título */
+.reloj-container h1 {
+    margin-bottom: 20px;
+    font-size: 28px;
+    letter-spacing: 2px;
+}
+
+/* Caja principal del reloj */
+.reloj {
+    background: rgba(255, 255, 255, 0.1);
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    border-radius: 15px;
+    padding: 20px 40px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+    display: inline-block;
+    font-size: 60px;
+    font-weight: bold;
+}
+
+/* Estilo de los números */
+.reloj span {
+    text-shadow: 0 0 15px rgba(255, 255, 255, 0.6);
+}
+
+/* Estilo del AM/PM */
+#ampm {
+    font-size: 25px;
+    margin-left: 10px;
+    vertical-align: super;
+    color: #f2b632;
+}
+
+/* Animación de los puntos (:) */
+.puntos {
+    animation: parpadeo 1s infinite;
+}
+
+@keyframes parpadeo {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}
